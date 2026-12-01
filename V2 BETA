@@ -517,6 +517,7 @@ local ToolData = {
     {id = "7314683914563", name = "TP TOOL", link = "https://raw.githubusercontent.com/YuMAID369/TP-TOOL-v1/refs/heads/main/TP%20Tool"},
     {id = "7314683914566", name = "SELECT\nMATTER TP", link = "https://raw.githubusercontent.com/YuMAID369/ToolSpwnTp/refs/heads/main/SPWNTPtool"},
     {id = "7314683914567", name = "SELECT\nMATTER V3", link = "https://raw.githubusercontent.com/YuMAID369/SELECT-MATTER-V3-/refs/heads/main/FLING%20V3%20TOOL%20SPWN"},
+    {id = "7314683914567", name = "BINOCULO V1", link = "https://raw.githubusercontent.com/function-fin/BIN-CULO-V1/refs/heads/main/ZOOM"},
     {id = "7314683914568", name = "FLING AURA\nBALL", link = "https://raw.githubusercontent.com/function-fin/Pr0t0tip0-aura-BA-/refs/heads/main/Aura%20BA/Aura%20BALL%20x1v2"}
 }
 
