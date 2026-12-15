@@ -435,7 +435,7 @@ UIS.InputEnded:Connect(function(input)
 end)
 
 local HeaderBar = Create("Frame", MainFrame, {Size = UDim2.new(1, 0, 0, 65), BackgroundTransparency = 1, ZIndex = 11})
-local Title = Create("TextLabel", HeaderBar, {Size = UDim2.new(1, -90, 0, 50), Position = UDim2.new(0, 45, 0, 5), BackgroundTransparency = 1, Text = "SOBRE O PROJECT SPAWN", TextColor3 = Color3.fromRGB(255,255,255), TextSize = 24, Font = Enum.Font.Arcade, TextWrapped = true, TextXAlignment = Enum.TextXAlignment.Center, TextYAlignment = Enum.TextYAlignment.Center, ZIndex = 11})
+local Title = Create("TextLabel", HeaderBar, {Size = UDim2.new(1, -90, 0, 50), Position = UDim2.new(0, 45, 0, 5), BackgroundTransparency = 1, Text = "SOBRE O PROJECT SPWAN", TextColor3 = Color3.fromRGB(255,255,255), TextSize = 24, Font = Enum.Font.Arcade, TextWrapped = true, TextXAlignment = Enum.TextXAlignment.Center, TextYAlignment = Enum.TextYAlignment.Center, ZIndex = 11})
 Create("Frame", HeaderBar, {Name = "WhiteSeparator", Size = UDim2.new(1, -20, 0, 4), Position = UDim2.new(0.5, 0, 0, 56), AnchorPoint = Vector2.new(0.5, 0), BackgroundColor3 = Color3.fromRGB(255,255,255), BorderSizePixel = 0, ZIndex = 11})
 
 local LeftBtn = Create("TextButton", HeaderBar, {Size = UDim2.new(0, 38, 0, 38), Position = UDim2.new(0, 10, 0, 10), BackgroundColor3 = Color3.fromRGB(255,255,255), Text = "<", TextColor3 = Color3.fromRGB(0,0,0), TextSize = 28, Font = Enum.Font.SourceSansBold, Visible = false, ZIndex = 12}, 6)
@@ -671,7 +671,7 @@ local AnatomyBadge = Create("Frame", CharacterSection, {
 CreateLabel(AnatomyBadge, {
     Name = "AnatomyBadgeText",
     Size = UDim2.new(1, 0, 1, 0),
-    Text = "Anatomia",
+    Text = "ENTITY",
     TextSize = 11,
     TextXAlignment = Enum.TextXAlignment.Center,
     ZIndex = 15
