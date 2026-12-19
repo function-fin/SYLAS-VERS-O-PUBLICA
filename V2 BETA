@@ -1020,6 +1020,7 @@ local ScriptData = {
     ["TIME STOP V1 BETA"] = "https://raw.githubusercontent.com/YuMAID369/TIME-STOP-V1-SPWN-/refs/heads/main/Stop%20time%20SpwnCub",
     ["BUFF Humanoid Simple"] = "https://raw.githubusercontent.com/function-fin/Buff-Simple/refs/heads/main/SIMPLE%20BUFF%20UPDATE",
     ["SCANNER PARTS AND MATTER"] = "https://raw.githubusercontent.com/function-fin/Scanner-MATTER-Server/refs/heads/main/Scanner%20MATTER%20Beta",
+    ["PROJECT Inventory Organizer "] = "https://raw.githubusercontent.com/function-fin/Inventory-Organizer-Project-v1/refs/heads/main/V1 Inventory Organizer",
     ["HUMANOID STATUS VIEW"] = "https://raw.githubusercontent.com/YuMAID369/Humanoid-Status-VIEW-/refs/heads/main/SPWNCUB",
     ["INSPECIONAR TELA DESING V1"] = "https://raw.githubusercontent.com/function-fin/Desing-SIZE-ui-Project/refs/heads/main/SYLAS",
     ["Documentation"] = "https://raw.githubusercontent.com/function-fin/Lore-confidential-document/refs/heads/main/Paperwork",
