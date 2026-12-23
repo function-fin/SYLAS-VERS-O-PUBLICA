@@ -1054,6 +1054,9 @@ local ScriptData = {
 local PatchNoticeFunctions = {
     ["SOUND BOX GUI"] = true,
     ["Sound ALL Beta"] = true,
+    ["Prop data collector"] = true,
+    ["CLOCK V2 Deep SPWN"] = true,
+    ["CLOCK CREATOR PROPs"] = true,
 }
 
 local PrivateFunctions = {
