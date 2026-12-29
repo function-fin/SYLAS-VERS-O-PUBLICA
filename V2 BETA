@@ -1059,6 +1059,7 @@ local PatchNoticeFunctions = {
 local PrivateFunctions = {
     ["CHAT PV ADM"] = true,
     ["Documentation"] = true,
+["CHINOOK ANNOY"] = true,
     ["SKYBOX NUKE"] = true,
     ["Summoner Vehicles Panel"] = true,
 }
